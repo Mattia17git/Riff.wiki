@@ -6,9 +6,10 @@
 |:--|:--|:--|
 | Black | Pure black, high contrast | iOS 17 and later |
 | White | Clean white, high contrast | iOS 17 and later |
-| Liquid Glass | Neutral glass cards and buttons | iOS 26 and later |
+| Liquid Glass | Neutral glass cards and buttons | iPhone, iOS 26 and later |
+| Material You | Colors from your wallpaper | Android 12 and later |
 
-Riff checks your iOS version and only enables Liquid Glass where the system supports it.
+Riff checks your system version and only enables Liquid Glass or Material You where it is supported.
 
 ## Language
 

@@ -6,7 +6,7 @@ You don't need a Mac. GitHub Actions builds everything.
 
 | Workflow | Starts when | What it does | Time |
 |:--|:--|:--|:--|
-| **Build IPA** | You change the app, or by hand | Builds the IPA, publishes a release, then the install page | About 10 minutes |
+| **Build apps** | You change either app, or by hand | Builds the IPA and the APK in parallel, publishes one release, then the install page | About 10 minutes |
 | **Publish install page** | You change only the page, or by hand | Republishes the page using the latest release | About 1 minute |
 
 Changes to README files and the wiki start nothing.
@@ -27,10 +27,17 @@ Changes to README files and the wiki start nothing.
 
 | Secret | Required | Use |
 |:--|:--:|:--|
-| `SPOTIFY_CLIENT_ID` | No | Ships your Spotify Client ID in every build |
+| `SPOTIFY_CLIENT_ID` | No | Ships your Spotify Client ID in both apps |
+| `ANDROID_KEYSTORE` | Recommended | Base64 of the Android signing key, so APKs can update each other |
+| `ANDROID_KEYSTORE_PASSWORD` | With the key | Its password |
+| `ANDROID_KEY_ALIAS` | With the key | The key alias |
 | `IOS_CERTIFICATE_P12` | No | Direct install, see [Direct install signing](Direct-Install-Signing) |
 | `IOS_CERTIFICATE_PASSWORD` | No | Same |
 | `IOS_PROVISIONING_PROFILE` | No | Same |
+
+## Android
+
+The Android app is in `android/`, written in Kotlin with Jetpack Compose and Material 3. It reads the same translations and songbook as the iPhone app. Open the folder in Android Studio or run `gradle :app:assembleDebug` with JDK 17.
 
 ## On a Mac
 

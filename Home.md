@@ -6,7 +6,7 @@
 
 <p align="center">Every song, ready to play.</p>
 
-Riff is an iPhone app for guitar players. You pick a song, from Spotify or from the open music catalog, and Riff tells you how to play it: chords, key, tempo, capo, tuning, strumming and lyrics. It also has a tuner, a chord and scale library and a metronome.
+Riff is an iPhone and Android app for guitar players. You pick a song, from Spotify or from the open music catalog, and Riff tells you how to play it: chords, key, tempo, capo, tuning, strumming and lyrics. It also has a tuner, a chord and scale library and a metronome.
 
 ## Start here
 

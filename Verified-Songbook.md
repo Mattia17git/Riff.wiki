@@ -10,13 +10,20 @@ Wonderwall, Let It Be, Knockin' on Heaven's Door, Hotel California, Wish You Wer
 
 ## Adding a song
 
-Sheets live in [`Riff/Core/Music/SongBook.swift`](https://github.com/Mattia17git/Riff/blob/main/Riff/Core/Music/SongBook.swift). Add an entry like this:
+Sheets live in [`Riff/Resources/Shared/songbook.json`](https://github.com/Mattia17git/Riff/blob/main/Riff/Resources/Shared/songbook.json), shared by the iPhone and the Android app. Add an entry like this:
 
-```swift
-Entry(title: "Let It Be", artist: "The Beatles", capo: 0, tempo: 72, key: "C", sections: [
-    ("verse", "C G Am F C G F C"),
-    ("chorus", "Am G F C C G F C")
-]),
+```json
+{
+  "title": "Let It Be",
+  "artist": "The Beatles",
+  "capo": 0,
+  "tempo": 72,
+  "key": "C",
+  "sections": [
+    { "name": "verse", "chords": "C G Am F C G F C" },
+    { "name": "chorus", "chords": "Am G F C C G F C" }
+  ]
+}
 ```
 
 | Field | What to put |

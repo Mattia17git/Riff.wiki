@@ -25,7 +25,7 @@ On the welcome screen, or in **Settings → Language**. The change is immediate 
 
 ## Fixing a translation
 
-The texts are in `Riff/Resources/Localization/<language>.lproj/Localizable.strings`, one line per text:
+The texts are in `Riff/Resources/Localization/<language>.lproj/Localizable.strings`, one line per text. The Android app reads the same files, so a fix applies to both:
 
 ```
 "tuner.inTune" = "In tune";

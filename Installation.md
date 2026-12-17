@@ -2,7 +2,7 @@
 
 Riff is not on the App Store. Every build is published on the [install page](https://mattia17git.github.io/Riff/) and on the [Releases](https://github.com/Mattia17git/Riff/releases) page. Open the install page in Safari on your iPhone and pick one of the options below.
 
-Riff needs iOS 17 or later.
+Riff needs iOS 17 or later on iPhone and Android 8 or later on Android.
 
 ## AltStore
 
@@ -31,6 +31,16 @@ Tap **Download IPA** and install it with [Sideloadly](https://sideloadly.io) or 
 ## Install button
 
 On builds signed with a paid Apple Developer account the page also shows an **Install** button that uses the native iOS prompt. See [Direct install signing](Direct-Install-Signing).
+
+## Android: APK
+
+1. On the install page tap **Download APK**.
+2. Open the file. The first time, Android asks you to allow installs from your browser: allow it and go back.
+3. Install.
+
+## Android: Obtainium
+
+[Obtainium](https://github.com/ImranR98/Obtainium) installs apps straight from GitHub releases and keeps them updated. On the install page tap **Obtainium** and confirm.
 
 ## After installing
 
